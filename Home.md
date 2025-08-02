@@ -7,7 +7,7 @@ Currently the following RSD-DSLs are available:
 - RSD - the main language to define your domain types and services
 - RRSD - language to expose your services as REST-Endpoints
 
-# Sample
+## Sample
 
 sample.rsd
 ```
