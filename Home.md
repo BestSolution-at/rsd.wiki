@@ -44,7 +44,10 @@ resource Person at '/api/person' {
   PATCH update at '${key}' => {
     204
   }
-  DELETE delete at '${key}'
+  DELETE delete at '${key}' => {
+    200
+    404: NotFound
+  }
 }
 ```
 
