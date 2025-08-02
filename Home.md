@@ -53,7 +53,7 @@ resource Person at '/api/person' {
 
 # OpenAPI and RSD
 
-RSD is much more opinionated than OpenAPI who has much more freedom, so you can not express everything in RSD one can express in OpenAPI. This freedom although comes with a price. Handcrafting OpenAPI-Spec is fairly painful and it is next to impossible to grasp from a give OpenAPI-Specfication how the types and services look like.
+RSD is much more opinionated than OpenAPI who has much more freedom, so you can not express everything in RSD one can express in OpenAPI. This freedom although comes with a price. Handcrafting OpenAPI-Spec is fairly painful and it is next to impossible to grasp from a give OpenAPI-Specfication how the types and services look like ([see the above sample as OpenAPI](https://raw.githubusercontent.com/BestSolution-at/rsd/refs/heads/main/dsl/examples/simple/generated/openapi/openapi.json)).
 
 As OpenAPI is more or less an industry standard there is the possibility to generate OpenAPI-Specifications from your RSD files.
 
