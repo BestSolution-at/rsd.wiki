@@ -9,7 +9,7 @@ Currently the following RSD-DSLs are available:
 
 ## Sample
 
-sample.rsd
+[simple-sample.rsd](https://github.com/BestSolution-at/rsd/blob/main/dsl/examples/simple/simple-sample.rsd)
 ```
 patchable record Person {
   @id id: string
@@ -30,7 +30,7 @@ service Person {
 }
 ```
 
-sample.rrsd
+[sample.rrsd](https://github.com/BestSolution-at/rsd/blob/main/dsl/examples/simple/sample.rrsd)
 ```
 resource Person at '/api/person' {
   GET get at '${key}' => {
